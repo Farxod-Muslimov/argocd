@@ -5,14 +5,18 @@ Name of the folder represent name of the EKS Cluster (Except HelmCharts).
 ```
 |
 ├── HelmCharts                 # All Helm Charts
-|   ├── ChartTest1
-|   │   ├── Chart.yaml
+|   ├── MyChart1
 |   │   ├── templates
+|   |   |   ├── deployment.yaml
+|   |   |   ├── service.yaml
+|   │   ├── Chart.yaml
 |   │   ├── values_prod.yaml   # PROD Values
 |   │   └── values.yaml        # Default Values
-|   └── ChartTest2
-|       ├── Chart.yaml
+|   └── MyChart2
 |       ├── templates
+|       |   ├── deployment.yaml
+|       |   ├── service.yaml
+|       ├── Chart.yaml
 |       ├── values_prod.yaml   # PROD Values
 |       └── values.yaml        # Default Values
 |
