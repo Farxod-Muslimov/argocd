@@ -1,6 +1,6 @@
 # Default Values for my Helm Chart
 
 container:
-  image: httpd:latest
+  image: farxod1992/app1:v1
 
 replicaCount: 1
