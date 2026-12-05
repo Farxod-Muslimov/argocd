@@ -2,7 +2,8 @@
 
 Name of the folder represent name of the EKS Cluster (Except HelmCharts).
 
-
+```
+|
 ├── HelmCharts                 # All Helm Charts
 |   ├── ChartTest1
 |   │   ├── Chart.yaml
@@ -20,4 +21,4 @@ Name of the folder represent name of the EKS Cluster (Except HelmCharts).
     │   ├── app1.yaml
     │   └── app2.yaml
     └── root.yaml              # Root ArgoCD Application
-  
+``` 
